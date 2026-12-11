@@ -62,7 +62,7 @@ DESCRIPTION = "BazaarCore: Foundation assembly, Core/Ext, and Tier 3 packages";
 HOMEPAGE = "https://github.com/OuluBSD/BazaarCore";
 GIT_REPO = "https://github.com/OuluBSD/BazaarCore.git";
 GIT_BRANCH = "main";
-UPP_ASSEMBLY = "patched-uppsrc,uppsrc";
+UPP_ASSEMBLY = "staged/uppsrc,uppsrc";
 DEFAULT_PACKAGE = "uppsrc/Manager";
 
 IUSE = [ "blitz", "debug", "gui", "shared", "usemalloc", "tui" ];
